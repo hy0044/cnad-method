@@ -14,6 +14,12 @@ CNAD separates three responsibilities: the **Strategist** helps turn human inten
 >
 > The Reviewer judges the result, not the implementation story.
 
+## AI-Generated Prompt First
+
+> Humans define intent. AI designs prompts.
+
+By default, AI generates the implementation prompt as part of designing the Builder's working context. The [workflow](templates/method/workflow.md#ai-generated-prompt-first) explains how to give the Builder just enough guidance and when to revisit the prompt.
+
 ## Status
 
 CNAD is an early hypothesis under active dogfooding. The npm CLI is intentionally small and exists to install and maintain repository-readable method files safely.
